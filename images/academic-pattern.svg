@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100" fill="none">
+  <!-- Quiet, original geometric linework for the page margins. -->
+  <g stroke="#a69c85" stroke-width="0.8" opacity="0.25">
+    <g transform="translate(30 145) rotate(-16)">
+      <path d="M-70 55 Q0 45 40-80 Q80 45 150 55 M-60 61 Q0 49 40-67 Q80 49 140 61 M-50 67 Q0 55 40-52 Q80 55 130 67 M-40 73 Q0 61 40-36 Q80 61 120 73 M-30 79 Q0 68 40-19 Q80 68 110 79 M-20 85 Q0 76 40-2 Q80 76 100 85 M-10 91 Q10 85 40 16 Q70 85 90 91 M0 97 Q20 93 40 35 Q60 93 80 97 M10 103 Q30 99 40 55 Q50 99 70 103 M20 109 Q35 107 40 76 Q45 107 60 109"/>
+      <path d="M-70 55 20 109 M-50 52 25 106 M-30 45 30 102 M-10 25 35 95 M10-9 38 84 M40-80 40 76 M70-9 42 84 M90 25 45 95 M110 45 50 102 M130 52 55 106 M150 55 60 109"/>
+      <path d="M-83 64 58 126 164 63 M40-99 40 125" stroke-dasharray="3 5"/>
+    </g>
+    <g transform="translate(1400 165) rotate(-22)">
+      <ellipse rx="178" ry="101"/>
+      <ellipse rx="168" ry="91"/>
+      <ellipse rx="151" ry="75"/>
+      <ellipse rx="128" ry="57"/>
+      <ellipse rx="105" ry="41"/>
+      <ellipse rx="91" ry="32"/>
+      <ellipse cx="-129" rx="49" ry="43"/>
+      <ellipse cx="129" rx="49" ry="43"/>
+      <ellipse cx="-112" cy="-34" rx="45" ry="48" transform="rotate(25 -112 -34)"/>
+      <ellipse cx="-65" cy="-58" rx="36" ry="42" transform="rotate(22 -65 -58)"/>
+      <ellipse cy="-66" rx="23" ry="35"/>
+      <ellipse cx="65" cy="-58" rx="36" ry="42" transform="rotate(-22 65 -58)"/>
+      <ellipse cx="112" cy="-34" rx="45" ry="48" transform="rotate(-25 112 -34)"/>
+      <ellipse cx="-112" cy="34" rx="45" ry="48" transform="rotate(-25 -112 34)"/>
+      <ellipse cx="-65" cy="58" rx="36" ry="42" transform="rotate(-22 -65 58)"/>
+      <ellipse cy="66" rx="23" ry="35"/>
+      <ellipse cx="65" cy="58" rx="36" ry="42" transform="rotate(22 65 58)"/>
+      <ellipse cx="112" cy="34" rx="45" ry="48" transform="rotate(25 112 34)"/>
+    </g>
+    <g transform="translate(40 670) rotate(-28)">
+      <ellipse rx="49" ry="123"/>
+      <ellipse rx="45" ry="119"/>
+      <ellipse rx="41" ry="115"/>
+      <ellipse rx="37" ry="111"/>
+      <ellipse rx="49" ry="123" transform="rotate(70)"/>
+      <ellipse rx="45" ry="119" transform="rotate(70)"/>
+      <ellipse rx="41" ry="115" transform="rotate(70)"/>
+      <ellipse rx="37" ry="111" transform="rotate(70)"/>
+      <ellipse rx="49" ry="123" transform="rotate(140)"/>
+      <ellipse rx="45" ry="119" transform="rotate(140)"/>
+      <ellipse rx="41" ry="115" transform="rotate(140)"/>
+      <ellipse rx="37" ry="111" transform="rotate(140)"/>
+    </g>
+    <g transform="translate(1400 780)">
+      <ellipse rx="132" ry="40"/>
+      <ellipse rx="132" ry="40" transform="rotate(15)"/>
+      <ellipse rx="132" ry="40" transform="rotate(30)"/>
+      <ellipse rx="132" ry="40" transform="rotate(45)"/>
+      <ellipse rx="132" ry="40" transform="rotate(60)"/>
+      <ellipse rx="132" ry="40" transform="rotate(75)"/>
+      <ellipse rx="132" ry="40" transform="rotate(90)"/>
+      <ellipse rx="132" ry="40" transform="rotate(105)"/>
+      <ellipse rx="132" ry="40" transform="rotate(120)"/>
+      <ellipse rx="132" ry="40" transform="rotate(135)"/>
+      <ellipse rx="132" ry="40" transform="rotate(150)"/>
+      <ellipse rx="132" ry="40" transform="rotate(165)"/>
+    </g>
+  </g>
+</svg>
